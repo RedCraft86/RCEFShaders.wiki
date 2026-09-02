@@ -1,3 +1,5 @@
+## About
+
 **Toggle key:** `Alt + Numpad 7`, editable under `KeyShowCamCoords` in `RCEFShaders.ini`
 
 This feature shows the world-space coordinates of the active player camera on the top right of the screen. As this requires terrain from the game world to function, it is only available in maps that does have a piece of terrain and said terrain must remain rendered.
@@ -6,10 +8,7 @@ This feature shows the world-space coordinates of the active player camera on th
 
 **Known Issues:** This may not work in certain areas or certain directions, if you encounter such case, describe the area and direction (ideally a photo will help) so I can go there and fix the problem.
 
-**Before:**
+## Preview
+Camera coordinates on the top right.
 
-TODO: Image
-
-**After:**
-
-TODO: Image
+![](https://raw.githubusercontent.com/RedCraft86/RCEFShaders/v1.5/Previews/CamCoords.png)
