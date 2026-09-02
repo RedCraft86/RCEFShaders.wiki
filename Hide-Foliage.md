@@ -1,3 +1,5 @@
+## About
+
 **Toggle key:** `Alt + Numpad 5`, editable under `KeyHideFoliage` in `RCEFShaders.ini`
 
 This feature prevents the foliage in the game from rendering. Especially useful when climbing mountains in Wuling as they can get quite dense with bushes and trees.
@@ -6,10 +8,10 @@ This feature prevents the foliage in the game from rendering. Especially useful 
 
 **Known Issue:** Due to what is assumed to be Level-of-Detail (LoD) transitions, the foliage may flicker in and out as you get closer or further away from them. There is an experimental hash located in `RCEFShaders/Modules/HideFoliage.ini` but it seems to cause severe issues related to the motion vectors on the screen. Someone smarter should probably try to handle this instead.
 
-**Before:**
+## Before
 
-TODO: Image
+![](https://raw.githubusercontent.com/RedCraft86/RCEFShaders/v1.5/Previews/Foliage_Pre.png)
 
-**After:**
+## After
 
-TODO: Image
+![](https://raw.githubusercontent.com/RedCraft86/RCEFShaders/v1.5/Previews/Foliage_Post.png)
