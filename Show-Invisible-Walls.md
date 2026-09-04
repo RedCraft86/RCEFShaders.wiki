@@ -9,7 +9,7 @@ This feature renders most (if not all) of the invisible walls that are around th
 
 **Known Issue 1:** This may not work in certain areas or certain directions, if you encounter such case, describe the area and direction (ideally a photo will help) so I can go there and fix the problem.
 
-**Known Issue 2:** As the datamined data contains gaps, not all holes in the invisible walls may actually be a hole. Use the explosive test to make validate a gap before putting in the effort to potentially set up an impossible zipline route. We are currently looking for a more reliable way of extracting these walls but none exist as of now.
+**Known Issue 2:** As the datamined data contains gaps, not all holes in the invisible walls may actually be a hole. Use the throwable explosive test to validate a gap before putting in the effort to accidentally set up an impossible zipline route. We are currently looking for a more reliable way of extracting these walls but none exist as of now.
 
 **Experimental:** There is an experimental feature in `RCEFShaders/Modules/ShowInvisWalls.ini` named `selfDepthTest` which can be used to cull invisible walls behind other invisible walls to avoid visual clutter. However, this feature requires that you input the current game resolution that you are playing with, so fill `resWidth` and `resHeight` when using it.
 
