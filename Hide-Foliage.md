@@ -19,7 +19,7 @@ The foliage hiding feature has 2 modes:
 
 ![](https://raw.githubusercontent.com/RedCraft86/RCEFShaders/v1.5/Previews/Foliage_Mode1.png)
 
-## Mode 1 (Hide Nearby Foliage)
+## Mode 2 (Hide Nearby Foliage)
 Ideal for taking pictures in ares full of foliage covering the camera without ruining the rest of the scene.
 
 ![](https://raw.githubusercontent.com/RedCraft86/RCEFShaders/v1.5/Previews/Foliage_Mode2.png)
