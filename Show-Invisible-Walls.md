@@ -1,7 +1,7 @@
 ## Info
 **Invisible Walls** are a major obstacle for zipmaxxers as they can prevent climbing up certain mountains or zipping between certain unorthodox areas of the map.
 
-This feature lets you visualize most of the invisible walls that are in the map around you. With this, you can carefully author your Out-of-Bounds routes without getting hit with the dreaded "Zipline Blocked" message after you spent hours climbing some hill.
+This feature visualizes most of the invisible walls that are in the map around you. With this, you can carefully author your Out-of-Bounds routes without getting hit with the dreaded "Zipline Blocked" message after you spent hours climbing some hill.
 
 **Note:** Some invisible walls let ziplines pass through them and only block the player. There isn't a way to tell between the two other than trying it yourself or seeing what others have made.
 
