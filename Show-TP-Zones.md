@@ -3,7 +3,7 @@
 
 This feature visualizes these obnoxious zones letting you avoid them instead of accidentally walking where you shouldn't and getting sent a few miles back.
 
-**NOTE:** Teleport Zones and Eviction Zones are **different** things. Teleport Zones **immediately** fade and teleport. Eviction Zones **count 3 seconds** before fading and teleporting.
+**Note:** Teleport Zones and Eviction Zones are **different** things. Teleport Zones **immediately** fade and teleport. Eviction Zones **count 3 seconds** before fading and teleporting.
 
 **Fun Fact:** Valley-4 does not seem to have any Teleport Zones as of writing (game version 1.5) meaning these were a new addition in Wuling.
 
