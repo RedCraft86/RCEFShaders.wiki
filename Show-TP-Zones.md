@@ -1,5 +1,5 @@
 ## Info
-**Teleport Zone** is a type of zone similar to [[death/kill zones|Show-Kill-Zones]], these do not block zipping between areas but it does prevent ground traversal as entering them will immediately teleport you to your last valid respawn location (or regional main respawn point if there's none).
+**Teleport Zones** are a type of zone similar to [[death/kill zones|Show-Kill-Zones]], these do not block zipping between areas but it does prevent ground traversal as entering them will immediately teleport you to your last valid respawn location (or regional main respawn point if there's none).
 
 This feature visualizes these obnoxious zones letting you avoid them instead of accidentally walking where you shouldn't and getting sent a few miles back.
 
