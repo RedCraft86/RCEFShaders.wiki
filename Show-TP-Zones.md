@@ -5,7 +5,7 @@ This feature visualizes these obnoxious zones letting you avoid them instead of 
 
 **Note:** Teleport Zones and Eviction Zones are **different** things. Teleport Zones **immediately** fade and teleport. Eviction Zones **count 3 seconds** before fading and teleporting.
 
-**Fun Fact:** Valley-4 does not seem to have any Teleport Zones as of writing (game version 1.5) meaning these were a new addition in Wuling.
+**Fun Fact:** Valley 4 does not seem to have any Teleport Zones as of writing (game version 1.5) meaning these were a new addition in Wuling.
 
 ## Disabled
 ![Off](https://github.com/RedCraft86/RCEFShaders/blob/wiki-content/Features/Feat_ZoneTP_Off.png)
