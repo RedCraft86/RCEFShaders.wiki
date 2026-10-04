@@ -1,1 +1,0 @@
-## NOTE: This wiki currently being rewritten to match the features of 1.6-BETA 1
