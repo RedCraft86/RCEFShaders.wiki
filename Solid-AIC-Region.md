@@ -5,7 +5,7 @@ While these borders technically do get rendered, they only appear close to other
 
 **Note:** In pre-1.4 regions, these borders can be used to determine eviction zones as going beyond them without entering another region will typically start the 3 second timer. However, starting from North Wuling Exclusion Zone, the devs have started to not align the border and eviction zones anymore, so you may encounter eviction zones early without even going beyond the border.
 
-**Fun Fact:** This feature was made for the 1.1-1.2 era where they used to be a bug dubbed "Airplane" which would let you noclip and fly. It existed to prevent accidentally walking into eviction zones as reorienting the player with that bug can be challenging.
+**Fun Fact:** This feature was made for the 1.1-1.2 era where there used to be a bug dubbed "Airplane" which would let you noclip and fly. It existed to prevent accidentally walking into eviction zones as reorienting the player with that bug can be challenging.
 
 ## Normal
 ![Normal](https://github.com/RedCraft86/RCEFShaders/blob/wiki-content/Features/Feat_SolidRegion_Off.png)
