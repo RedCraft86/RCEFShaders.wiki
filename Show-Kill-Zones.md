@@ -1,5 +1,5 @@
 ## Info
-**Death/Kill Zones** is another feature that makes zipmaxxing difficult in certain areas of the map. Unlike [[invisible walls|Show-Invisible-Walls]], these do not block zipping between areas but it does prevent ground traversal as entering them will immediately cause your character to get a heart attack.
+**Death/Kill Zone** is another feature that makes zipmaxxing difficult in certain areas of the map. Unlike [[invisible walls|Show-Invisible-Walls]], these do not block zipping between areas but it does prevent ground traversal as entering them will immediately cause your character to get a heart attack.
 
 This feature visualizes these danger zones letting you avoid them as you traverse the incomplete lands beyond the game bounds without being jumpscared by an immediate death and respawning somewhere far back.
 
