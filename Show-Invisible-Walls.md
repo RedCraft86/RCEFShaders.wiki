@@ -5,7 +5,9 @@ This feature visualizes most of the invisible walls that are in the map around y
 
 **Note:** Some invisible walls let ziplines pass through them and only block the player. There isn't a way to tell between the two other than trying it yourself or seeing what others have made.
 
-**Known Issue:** Due to the high number of invisible walls, the data mined from the game is mostly incomplete and may contain holes every once in a while. You can throw bombs into the air to verify if there is a wall at certain areas or not. This visualizer is only here as a visual reference.
+~~**Known Issue:** Due to the high number of invisible walls, the data mined from the game is mostly incomplete and may contain holes every once in a while. You can throw bombs into the air to verify if there is a wall at certain areas or not. This visualizer is only here as a visual reference.~~
+
+**Possible Issue:** A new data extraction method dumped the data for all the invisible walls in the respective maps. However, this may accidentally include temporary walls put up during quests. We have vetted and removed most of these from Valley-4 and Wuling seems free of them. However, if you encounter such "ghost walls," make an issue report.
 
 ## Disabled
 ![Off](https://github.com/RedCraft86/RCEFShaders/blob/wiki-content/Features/Feat_InvisWall_Off.png)
