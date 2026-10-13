@@ -8,14 +8,14 @@ This feature prevents this issue by culling out leaves and bushes. As of now, th
 ## Off
 **No culling**
 
-![Off](https://github.com/RedCraft86/RCEFShaders/blob/wiki-content/Features/Feat_FoliageCull_Off.png)
+![Off](https://github.com/RedCraft86/RCEFBackend/blob/main/Previews/Features/Feat_FoliageCull_Off.png)
 
 ## All
 **Cull all foliage**
 
-![All](https://github.com/RedCraft86/RCEFShaders/blob/wiki-content/Features/Feat_FoliageCull_All.png)
+![All](https://github.com/RedCraft86/RCEFBackend/blob/main/Previews/Features/Feat_FoliageCull_All.png)
 
 ## Proximity
 **Cull nearby foliage**
 
-![Proximity](https://github.com/RedCraft86/RCEFShaders/blob/wiki-content/Features/Feat_FoliageCull_Prox.png)
+![Proximity](https://github.com/RedCraft86/RCEFBackend/blob/main/Previews/Features/Feat_FoliageCull_Prox.png)
