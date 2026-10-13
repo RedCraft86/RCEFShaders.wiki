@@ -27,9 +27,9 @@ The menu can be opened by pressing `Alt + End` and have interactive buttons to t
 
 ## Features **NOT** Adding
 * Ability to see Eviction Zones in regions that come after Yinglung Pass  
-This feature is excluded as eviction zone data isn't available in the game client and is checked server-side.
+_This feature is excluded as eviction zone data isn't available in the game client and is checked server-side._
 * Ability to see Respawn/"Safe" Zones or the opposite-equivlent. (zones that save a respawn point when you die or leave a protocol space)  
-This feature is excluded for the same reason as Eviction Zones.
+_This feature is excluded for the same reason as Eviction Zones._
 
 ## Known Issues
 For some reason, the features under **Invisible Volumes** will not work for some users even though the states of shaders are not different for them and the mod still calls the same draw calls. We are currently unsure what causes this so people who are facing this problem will just have to deal with it for now.
