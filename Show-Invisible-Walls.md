@@ -10,7 +10,7 @@ This feature visualizes most of the invisible walls that are in the map around y
 **Possible Issue:** A new data extraction method dumped the data for all the invisible walls in the respective maps. However, this may accidentally include temporary walls put up during quests. We have vetted and removed most of these from Valley-4 and Wuling seems free of them. However, if you encounter such "ghost walls," make an issue report.
 
 ## Disabled
-![Off](https://github.com/RedCraft86/RCEFShaders/blob/wiki-content/Features/Feat_InvisWall_Off.png)
+![Off](https://github.com/RedCraft86/RCEFBackend/blob/main/Previews/Features/Feat_InvisWall_Off.png)
 
 ## Enabled
-![On](https://github.com/RedCraft86/RCEFShaders/blob/wiki-content/Features/Feat_InvisWall_On.png)
+![On](https://github.com/RedCraft86/RCEFBackend/blob/main/Previews/Features/Feat_InvisWall_On.png)
