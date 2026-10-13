@@ -6,7 +6,7 @@ This feature visualizes these danger zones letting you avoid them as you travers
 **Note:** All death zones should be visualized but know that there are certain death events that trigger differently which may not be visualized by this.
 
 ## Disabled
-![Off](https://github.com/RedCraft86/RCEFShaders/blob/wiki-content/Features/Feat_ZoneKill_Off.png)
+![Off](https://github.com/RedCraft86/RCEFBackend/blob/main/Previews/Features/Feat_ZoneKill_Off.png)
 
 ## Enabled
-![On](https://github.com/RedCraft86/RCEFShaders/blob/wiki-content/Features/Feat_ZoneKill_On.png)
+![On](https://github.com/RedCraft86/RCEFBackend/blob/main/Previews/Features/Feat_ZoneKill_On.png)
