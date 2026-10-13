@@ -7,7 +7,7 @@ This feature was mostly added for use alongside [Zipliner](https://zipliner.org/
 ## Dragging
 **Just like the toggle menu, the Coordinate display bar can also be moved to a more convenient location on screen.**
 
-![Dragging](https://github.com/RedCraft86/RCEFShaders/blob/wiki-content/Features/Feat_ShowCoords_Control.png)
+![Dragging](https://github.com/RedCraft86/RCEFBackend/blob/main/Previews/Features/Feat_ShowCoords_Control.png)
 
 ## Preview
-![Preview](https://github.com/RedCraft86/RCEFShaders/blob/wiki-content/Features/Feat_ShowCoords_Full.png)
+![Preview](https://github.com/RedCraft86/RCEFBackend/blob/main/Previews/Features/Feat_ShowCoords_Full.png)
