@@ -28,7 +28,7 @@ The menu can be opened by pressing `Alt + End` and have interactive buttons to t
 ## Features **NOT** Adding
 * Ability to see Eviction Zones in regions that come after Yinglung Pass  
 _This feature is excluded as eviction zone data isn't available in the game client and is checked server-side._
-* Ability to see Respawn/"Safe" Zones or the opposite-equivlent. (zones that save a respawn point when you die or leave a protocol space)  
+* Ability to see Respawn/"Safe" Zones. (Zones that save a respawn point when you die or leave a protocol space)  
 _This feature is excluded for the same reason as Eviction Zones._
 
 ## Known Issues
