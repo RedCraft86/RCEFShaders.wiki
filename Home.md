@@ -35,5 +35,6 @@ _This feature is excluded for the same reason as Eviction Zones._
 For some reason, the features under **Invisible Volumes** will not work for some users even though the states of shaders are not different for them and the mod still calls the same draw calls. We are currently unsure what causes this so people who are facing this problem will just have to deal with it for now.
 
 ## Mod Disclosure
-RCEFShaders and EFMI/XXMI required to load it does not affect the base games in ways that constitute "cheating" or "maliciously modifying client data." All this mod does is intercept calls in your GPU and modify them so your screens show things differently. It does not touch game memory or processes in ways that would modify any numerical data or create unauthorized requests.  
+RCEFShaders and EFMI/XXMI required to load it does not affect the base game in ways that constitute "cheating" or "maliciously modifying client data." All this mod does is intercept calls in your GPU and modify them so your screens show things differently. It does not touch game memory or processes in ways that would modify any numerical data or create unauthorized requests.  
+
 In other words, this mod changes your GPU render certain things and Endfield *just happens* to get modified due to matching hashes. :)
