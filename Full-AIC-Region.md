@@ -8,7 +8,7 @@ While these borders technically do get rendered, they only appear close to other
 **Fun Fact:** This feature was made for the 1.1-1.2 era where there used to be a bug dubbed "Airplane" which would let you noclip and fly. It existed to prevent accidentally walking into eviction zones as reorienting the player with that bug can be challenging.
 
 ## Normal
-![Normal](https://github.com/RedCraft86/RCEFBackend/blob/main/Previews/Features/Feat_SolidRegion_Off.png)
+![Normal](https://github.com/RedCraft86/RCEFBackend/blob/main/Previews/Features/Feat_FullRegion_Off.png)
 
 ## Solid
-![Solid](https://github.com/RedCraft86/RCEFBackend/blob/main/Previews/Features/Feat_SolidRegion_On.png)
+![Solid](https://github.com/RedCraft86/RCEFBackend/blob/main/Previews/Features/Feat_FullRegion_On.png)
