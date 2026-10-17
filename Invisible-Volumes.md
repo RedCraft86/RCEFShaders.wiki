@@ -1,8 +1,7 @@
-# Invisible Volumes
-
 The **Hidden Volumes** section of the menu displays geometry that is normally invisible. Use it to inspect obstacles and zone boundaries while planning an Out-of-Bounds route.
 
-Select the correct **Active Scene** first: **Valley-4** or **Wuling**. Each option can be toggled independently. These overlays show the supplied geometry; they do not disable collisions or zone behavior, and they are not a guarantee that every volume or currently active trigger is represented.
+Select the correct **Active Scene** first: **Valley-4** or **Wuling**. Each option can be toggled independently. They 
+are not a guarantee that every volume or currently active trigger is represented.
 
 ## Invisible Walls - `Invis-Walls`
 
