@@ -31,4 +31,4 @@ Under **Active Scene**, select **Valley-4** or **Wuling** to match your current 
 
 Feature selections, the active map, and menu position are saved. Features start disabled on a fresh configuration.
 
-See the [feature pages](Home#features) for previews and individual controls. If invisible-volume overlays do not appear, check the selected map and the [known issue](Home#known-issues).
+See the [feature pages](Home#available-features) for previews and individual controls. If invisible-volume overlays do not appear, check the selected map and the [known issue](Home#known-issues).
