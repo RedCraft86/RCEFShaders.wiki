@@ -16,7 +16,7 @@ The menu can be opened by pressing `Alt + End` and have interactive buttons to t
 * [[Show Teleport Zones|Show-TP-Zones]]
 
 **AIC System**
-* [[Solid AIC Region|Solid-AIC-Region]]
+* [[Full AIC Region|Full-AIC-Region]]
 * [[Solid AIC Tiles|Solid-AIC-Tiles]]
 
 **Miscellaneous**
