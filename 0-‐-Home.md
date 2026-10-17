@@ -7,7 +7,7 @@
 Starting from version `1.6.0`, RCEFShaders will use a special toggle menu to enable/disable features rather than blind keybinds.  
 The menu can be opened by pressing `Alt + End` and have interactive buttons to toggle features or drag it around.
 
-![Toggle Menu](https://github.com/RedCraft86/RCEFBackend/blob/main/Previews/Menu1.png)
+![Toggle Menu](https://github.com/RedCraft86/RCEFBackend/blob/main/Previews/Menu.png)
 
 ## Features
 **Invisible Volumes**
