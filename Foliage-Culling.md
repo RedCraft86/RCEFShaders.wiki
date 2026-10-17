@@ -1,4 +1,4 @@
-The **Foliage Culling** section hides supported trees, bushes, and grass to make routes and nearby terrain easier to inspect. It changes visibility without removing the underlying game objects or collisions.
+The **Foliage Culling** section hides supported trees, bushes, and grass to make routes and nearby terrain easier to inspect.
 
 | Mode | Behavior |
 | --- | --- |
