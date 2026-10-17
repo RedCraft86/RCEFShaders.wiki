@@ -14,20 +14,19 @@ The menu can be opened by pressing `Alt + End` and have interactive buttons to t
 * [[Show Invisible Walls|Show-Invisible-Walls]]
 * [[Show Death/Kill Zones|Show-Kill-Zones]]
 * [[Show Teleport Zones|Show-TP-Zones]]
+* [[Show Teleport Zones|Show-TP-Zones]]
 
 **AIC System**
 * [[Full AIC Region|Full-AIC-Region]]
 * [[Solid AIC Tiles|Solid-AIC-Tiles]]
 
 **Miscellaneous**
+* [[Render Mode|Render-Mode]]
 * [[Foliage Culling|Foliage-Culling]]
-* [[Unlit View|Unlit-View]]
 * [[Hide Game UI|Hide-Game-UI]]
 * [[Show Coordinates|Coordinates]]
 
 ## Features **NOT** Adding
-* Ability to see Eviction Zones in regions that come after Yinglung Pass  
-_This feature is excluded as eviction zone data isn't available in the game client and is checked server-side._
 * Ability to see Respawn/"Safe" Zones. (Zones that save a respawn point when you die or leave a protocol space)  
 _This feature is excluded for the same reason as Eviction Zones._
 
