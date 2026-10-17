@@ -2,7 +2,7 @@
 
 * The game, version **1.6+**.
 * [XXMI Launcher](https://github.com/SpectrumQT/XXMI-Launcher) with **EFMI** installed.
-* The RCEFShaders download from the [GameBanana page](https://gamebanana.com/mods/685376) or the [Releases tab](https://github.com/RedCraft86/RCEFShaders/releases)
+* The RCEFShaders download from the [GameBanana page](https://gamebanana.com/mods/685376) or the [Releases tab](https://github.com/RedCraft86/RCEFShaders/releases).
 
 ## Installing the Mod
 
