@@ -10,7 +10,7 @@ Press **Alt + End** to open or close the interactive menu. Click an option to ch
 
 <img src="https://github.com/RedCraft86/RCEFBackend/blob/main/Previews/OptionMenu.png?raw=true" alt="Interactive menu" width="600">
 
-## Available Features
+## Features
 * [Invisible Volumes](Invisible-Volumes)
 * [AIC Vision](AIC-Vision)
 * [Foliage Culling](Foliage-Culling)
