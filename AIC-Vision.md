@@ -1,12 +1,8 @@
 The **AIC Vision** section makes the game's AIC region and tile visuals easier to inspect. **Full-Regions** and **Solid-Tiles** are independent toggles and can be used together.
 
-These options change rendering only. They do not enlarge the actual buildable area or make an invalid tile valid.
-
 ## Full Regions - `Full-Regions`
 
 Replaces the supported AIC region shader with a cyan fill and animated diagonal stripes. This makes the region surfaces easier to follow while examining its extent.
-
-The override still follows the game's visibility and opacity controls. It does not reveal region geometry that the game never draws.
 
 | Off | On |
 | --- | --- |
