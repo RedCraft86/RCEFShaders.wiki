@@ -12,9 +12,10 @@ The menu can be opened by pressing `Alt + End` and have interactive buttons to t
 ## Features
 **Invisible Volumes**
 * [[Show Invisible Walls|Show-Invisible-Walls]]
+* [[Show Eviction Border|Show-Evict-Border]]
 * [[Show Death/Kill Zones|Show-Kill-Zones]]
 * [[Show Teleport Zones|Show-TP-Zones]]
-* [[Show Teleport Zones|Show-TP-Zones]]
+* [[Show Eviction Border|Show-Evict-Border]]
 
 **AIC System**
 * [[Full AIC Region|Full-AIC-Region]]
