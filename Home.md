@@ -21,12 +21,11 @@ Press **Alt + End** to open or close the interactive menu. The yellow handle can
 
 ## Features **NOT** Planned
 
-* **Visualize Respawn / "Safe" Zones:** Zones that save a respawn point for when you die or leave a protocol space.  
-  Their zone data is server-side, so this feature is excluded until a reliable extraction source exists.
+* **Visualize Respawn / "Safe" Zones:** Zones that save a respawn point for when you die or leave a protocol space. 
+  However, their zone data is server-side, so this feature is excluded until a reliable extraction source exists.
 * **Show Region Borders in Map:** Shows the AIC region border on the in-game map so you can better see placement of 
-  zips relative to others' maps.  
-  Maps in games like these use tiles placed in a grid, this would mean I would have to modify potentially hundreds 
-  of such tiles which is impractical
+  zips relative to others' maps. However, maps in games like these use tiles placed in a grid, this would mean I would 
+  have to modify potentially hundreds of such tiles which is impractical
 
 ## Known Issues
 
