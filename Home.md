@@ -6,7 +6,7 @@ factories and ending fields.
 
 ## Getting Started
 
-RCEFShaders is an EFMI mod made for game version **1.6+**. See [Installation](Installation) for setup instructions.
+RCEFShaders is an EFMI mod made for game version **1.7+**. See [Installation](Installation) for setup instructions.
 
 Press **Alt + End** to open or close the interactive menu. The yellow handle can be dragged to move the menu.
 
